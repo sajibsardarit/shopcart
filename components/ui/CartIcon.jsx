@@ -1,11 +1,16 @@
 import { ShoppingCart } from 'lucide-react'
+import Link from 'next/link'
 import React from 'react'
 
 const CartIcon = () => {
   return (
-    <div>
-      <ShoppingCart className='w-5 h-5 hover:text-shop_light_green cursor-pointer hoverEffect'/>
-    </div>
+    <Link href="/cart" className="relative inline-block">
+      <ShoppingCart className="w-5 h-5 hover:text-shop_light_green cursor-pointer hoverEffect" />
+      
+      <span className="absolute -top-1 -right-1 bg-shop_dark_green text-white w-3.5 h-3.5 rounded-full text-xs font-semibold flex items-center justify-center">
+        0
+      </span>
+    </Link>
   )
 }
 

@@ -139,3 +139,7 @@
 .hoverEffect{
   @apply transition-all duration-300 ease-in-out;
 }
+
+.group {
+  @apply relative inline-block;
+}
